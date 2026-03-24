@@ -234,3 +234,10 @@ For code contributions, see `docs/contributing.md` for architecture orientation,
 ## License
 
 MIT
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-24
